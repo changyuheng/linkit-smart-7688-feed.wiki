@@ -1,2 +1,0 @@
-- [ ] Use mt76 instead of .ko binary
-- [ ] Refine makefile
